@@ -1,0 +1,175 @@
+# Blender 5.0.1 MTL File: 'uploads_files_5585139_Woman.blend'
+# www.blender.org
+
+newmtl Bra
+Ns 70.000000
+Ka 0.700787 0.700787 0.700787
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 3
+map_Kd Bra_Diffuse.png
+map_Ks Bra_Specular.png
+map_d Bra_Opacity.png
+map_Bump -bm 1.000000 Bra_Normal.png
+
+newmtl Hair
+Ka 0.022727 0.022727 0.022727
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 3
+map_Kd Hair_Diffuse_Map.png
+map_Ns cavi1.png
+map_d Hair_Alpha_Map.png
+map_Bump -bm 0.400000 Hair_Normal_Map.png
+
+newmtl Std_Cornea_L
+Ns 110.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 1
+map_Kd Std_Cornea_L_Diffuse.jpg
+map_d Std_Cornea_L_Opacity.png
+
+newmtl Std_Cornea_R
+Ns 110.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 1
+map_Kd Std_Cornea_R_Diffuse.jpg
+map_d Std_Cornea_R_Opacity.png
+
+newmtl Std_Eye_L
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.600000 0.600000 0.600000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Std_Eye_L_Diffuse.jpg
+map_Bump -bm 1.000000 Std_Eye_L_Normal.png
+
+newmtl Std_Eye_R
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.600000 0.600000 0.600000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Std_Eye_R_Diffuse.jpg
+map_Bump -bm 1.000000 Std_Eye_R_Normal.png
+
+newmtl Std_Eyelash
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.600000 0.600000 0.600000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd Std_Eyelash_Diffuse.jpg
+map_d Std_Eyelash_Opacity.jpg
+
+newmtl Std_Lower_Teeth
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd Std_Lower_Teeth_Diffuse.jpg
+map_Bump -bm 1.000000 Std_Lower_Teeth_Normal.png
+
+newmtl Std_Nails
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.600000 0.600000 0.600000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Std_Nails_Diffuse.jpg
+map_Bump -bm 1.000000 Std_Nails_Normal.jpg
+
+newmtl Std_Skin_Arm
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.600000 0.600000 0.600000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Std_Skin_Arm_Diffuse.jpg
+map_Bump -bm 1.000000 Std_Skin_Arm_Normal.jpg
+
+newmtl Std_Skin_Body
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.600000 0.600000 0.600000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Std_Skin_Body_Diffuse.jpg
+map_Bump -bm 1.000000 Std_Skin_Body_Normal.jpg
+
+newmtl Std_Skin_Head
+Ns 200.000000
+Ka 0.109091 0.109091 0.109091
+Ks 0.600000 0.600000 0.600000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd Std_Skin_Head_Diffuse.jpg
+map_Bump -bm 1.000000 Std_Skin_Head_Normal.jpg
+
+newmtl Std_Skin_Leg
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.600000 0.600000 0.600000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Std_Skin_Leg_Diffuse.jpg
+map_Bump -bm 1.000000 Std_Skin_Leg_Normal.jpg
+
+newmtl Std_Tongue
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.600000 0.600000 0.600000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Std_Tongue_Diffuse.jpg
+map_Bump -bm 1.000000 Std_Tongue_Normal.jpg
+
+newmtl Std_Upper_Teeth
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd Std_Upper_Teeth_Diffuse.jpg
+map_Bump -bm 1.000000 Std_Upper_Teeth_Normal.png
+
+newmtl Underwear_Bottoms
+Ns 100.000015
+Ka 0.614173 0.614173 0.614173
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd Underwear_Bottoms_Diffuse.png
+map_Ks Underwear_Bottoms_Specular.png
+map_Bump -bm 1.000000 Underwear_Bottoms_Normal.png

@@ -1,0 +1,14 @@
+# Godot (généré à l'import)
+*.import
+.godot/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# > 100 Mo — regénérer sur Windows :
+butte/butte.glb
+butte/Meshy_AI_Rooted_Halo_0606232240_texture.fbx
+souche/stump.glb
+
+character/uploads_files_5585139_Woman.blend
